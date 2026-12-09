@@ -102,13 +102,13 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Nhóm: <!-- Điền: tên hoặc số nhóm -->
-- Thành viên nhóm: <!-- Điền: chỉ họ tên, cách nhau bằng dấu ;. Làm một mình thì ghi tên mình -->
-- Repo làm chung của nhóm: <!-- Điền: link repo nhóm commit cuối buổi, hoặc ghi "làm một mình" -->
-- Sản phẩm AI của nhóm: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Đỗ Thanh Mai
+- Mã học viên: 2A202603862
+- Lớp: Track 1
+- Nhóm: làm một mình
+- Thành viên nhóm: Đỗ Thanh Mai
+- Repo làm chung của nhóm: làm một mình
+- Sản phẩm AI của nhóm: Trợ lý đọc yêu cầu đặt vé qua Zalo, trích trường và soạn phản hồi theo lịch chuyến để nhân viên Nhà xe Đồng Hành duyệt.
 
 | Nhiệm vụ | File |
 |---|---|

@@ -1,21 +1,19 @@
 # 4 · Bảng Bây giờ / Tiếp theo / Sau này
 
-> Điền theo [Nhiệm vụ 4](../docs/07-nhiem-vu-4-lo-trinh.md). Mỗi tầng 1–2 việc lấy từ [danh sách việc](1-danh-sach-viec.md) và [các mức tự động](2-muc-tu-dong.md).
->
-> - **Bây giờ (0–3 tháng):** cam kết, có ngày giao. Đủ **8/8 dòng**.
-> - **Tiếp theo (3–6 tháng):** định hướng. Có giả thuyết, chỉ số và **ngày ra quyết định**; chưa hứa ngày giao.
-> - **Sau này (6–12 tháng):** khám phá. Ít chi tiết, **không ghi ngày**; ghi điều kiện để xem lại hoặc bỏ.
+Các mốc tính từ lúc bắt đầu kế hoạch. Mức độ tự động áp dụng cho [việc 2 và các bước mở rộng](1-danh-sach-viec.md). Ngưỡng và đơn vị chi phí theo [NV3](2-muc-tu-dong.md).
 
 | Dòng | Bây giờ (0–3 tháng) | Tiếp theo (3–6 tháng) | Sau này (6–12 tháng) |
 |---|---|---|---|
-| 1. Việc chính | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 2. Giả thuyết | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 3. Chỉ số và ngưỡng | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 4. Mức tự động | <!-- Điền: từ mức nào lên mức nào --> | <!-- Điền --> | <!-- Điền --> |
-| 5. Cổng đánh giá | <!-- Điền: chỉ số, ngưỡng, cỡ mẫu --> | <!-- Điền --> | <!-- Điền --> |
-| 6. Điều kiện cần | <!-- Điền: dữ liệu, hạ tầng, tuân thủ, con người --> | <!-- Điền --> | <!-- Điền --> |
-| 7. Căn cứ kinh tế | <!-- Điền: số từ CS9 và biên theo mức ở bảng C --> | <!-- Điền --> | <!-- Điền --> |
-| 8. Điều kiện dừng | <!-- Điền: NẾU [chỉ số] [không đạt/vượt ngưỡng] VÀO [ngày] THÌ [dừng / đổi hướng / lùi mức] --> | <!-- Điền --> | <!-- Điền --> |
+| 1. Việc chính | Việc 1: mở rộng bộ đề lên ≥ 200 ca, gồm ca đổi chiều, ngày mơ hồ, khách hỏi ngoài tuyến. Việc 2: thử trích trường và soạn lời đáp trên một tuyến Zalo. Gắn thông báo AI và nhật ký của việc 3, 6 vào thử nghiệm. | Việc 4: kiểm chứng tự gửi câu hỏi bổ sung trong phạm vi đã duyệt. Việc 5: thử công cụ FAQ và tóm tắt trên ≥ 30 hội thoại giả lập trước ngày 150, rồi mua nếu công cụ đạt yêu cầu bảo vệ dữ liệu và giảm thời gian đọc lại trung vị ≥ 30%. | Xét việc 7, tự giữ chỗ có giám sát, nếu tích hợp được tồn chỗ theo thời gian thực và đạt cổng Mức 3. |
+| 2. Giả thuyết | Ta tin rằng soạn đáp bám lịch riêng cho nhân viên trực Zalo sẽ tăng tỷ lệ gửi bản nháp nguyên văn mà vẫn bảo vệ khách khỏi giờ xe sai. | Ta tin rằng tự gửi câu hỏi bổ sung theo mẫu cho khách thiếu thông tin sẽ rút ngắn thời gian chờ và giảm nhu cầu sửa tay. | |
+| 3. Chỉ số và ngưỡng | Gửi nguyên văn ≥ 80% trên ≥ 300 tin thật và 0 critical. Theo dõi Sao Bắc Đẩu hằng tuần và lấy đường cơ sở thời gian xác nhận. | Trung vị đến phản hồi đầu ≤ 3 phút và tỷ lệ phải sửa < 5% trên ≥ 500 hội thoại có duyệt. | |
+| 4. Mức tự động | Mức 0 lên Mức 1 khi qua cổng. Nhân viên vẫn duyệt 100% và xác nhận vé. | Mức 1 lên Mức 2 khi qua cổng. Dự kiến duyệt 25%. | |
+| 5. Cổng đánh giá | case_pass ≥ 90% trên ≥ 200 ca giữ riêng, gửi nguyên văn ≥ 80% và 0 critical trên ≥ 300 tin thật, cận trên xấp xỉ 1%. Trưởng nhóm sản phẩm xác nhận. | Tỷ lệ phải sửa < 5% và trung vị đến phản hồi đầu ≤ 3 phút trên ≥ 500 hội thoại, 0 critical trên ≥ 1.000 ca, cận trên xấp xỉ 0,3%. Quản lý vận hành xác nhận. | Chỉ xét Mức 3 khi 0 critical trên ≥ 3.000 ca và tỷ lệ khiếu nại chênh ≤ 0 điểm phần trăm trên ≥ 3.000 ca mỗi nhóm, có giám đốc nhà xe xác nhận. |
+| 6. Điều kiện cần | Lịch theo chiều và bộ đề giữ riêng. 1 trưởng ca, 2 nhân viên trực Zalo, 12 giờ chuyên gia điều độ. Hàng duyệt, nhật ký và thông báo AI trước tin thật. Rà soát ngày 30, 60, 90 và khi có mô hình mới. | Bộ đề ≥ 500 ca, lịch đồng bộ, hồ sơ phân loại rủi ro, kịch bản lùi mức và trưởng ca trực hàng ngoại lệ. | |
+| 7. Căn cứ kinh tế | Bảng C ước lượng biên 59% ở Mức 0 và 1, chi phí 817 đ/hội thoại. Ngân sách thử tối đa 5 triệu đồng gồm 2,4 triệu công trực, 1,8 triệu công chuyên gia và 0,8 triệu hạ tầng, mô hình và dự phòng. | Mức 2 ước lượng 317 đ/hội thoại, biên 84%. Chỉ mở rộng khi số đo thử cho thấy biên ≥ 60%. | Chỉ xem xét nếu biên sau khi tính chi phí đồng bộ tồn chỗ vẫn ≥ 60%. Bảng C ước lượng 89% ở Mức 3 trước khi đo chi phí tích hợp. |
+| 8. Điều kiện dừng | NẾU tỷ lệ phải sửa > 20% hoặc có ≥ 1 critical trên mẫu ≥ 300 tin thật, hoặc chưa thu đủ 300 tin, VÀO ngày 60 THÌ giữ Mức 0, khóa mở tuyến mới và sửa prompt, lịch, bộ đề hoặc kéo dài thu mẫu nếu thiếu. Khi phát hiện critical thì dừng gửi theo gợi ý AI và báo trưởng ca ngay. Dừng thử khi chạm trần chi phí 5 triệu đồng. | NẾU tỷ lệ phải sửa ≥ 5% trên ≥ 500 hội thoại, trung vị phản hồi đầu > 3 phút, có ≥ 1 critical trong mẫu an toàn ≥ 1.000 ca, thiếu mẫu hoặc biên < 60% VÀO ngày 150 THÌ giữ Mức 1 và siết phạm vi tự gửi trước khi đo lại. | |
 
-- Ngày giao của tầng Bây giờ: <!-- Điền: ví dụ "ngày 60", hoặc ngày cụ thể -->
-- Ngày ra quyết định của tầng Tiếp theo: <!-- Điền: ví dụ "ngày 90", hoặc ngày cụ thể -->
+- Ngày giao của tầng Bây giờ: ngày 90 giao kết quả thử, bộ đề đã khóa và quyết định có bật Mức 1 trên tuyến thử.
+- Ngày ra quyết định của tầng Tiếp theo: ngày 150 quyết định có bật Mức 2 hay tiếp tục Mức 1.
+
+Ngân sách là trần chi phí trực tiếp của đợt thử, đề xuất trên cơ sở 60 giờ trực × 40.000 đồng/giờ, 12 giờ điều độ × 150.000 đồng/giờ và 800.000 đồng cho hạ tầng, mô hình và dự phòng. Kết quả ở ngày 60 là kiểm tra giữa kỳ. Nếu sửa mô hình, prompt hay quy tắc lịch, đo lại bộ đề và lấy mẫu tin thật cho đúng phiên bản trước ngày quyết định hoặc giữ Mức 0 nếu chưa đủ.
